@@ -1,0 +1,10 @@
+SUBJECTS — pick one:
+1. [Trigger] at [Company]: [result] without [usual cost]?
+2. [Pain] costing [Company] [number]?
+3. How [similar team] got [outcome] in [timeframe]
+OPENER: Saw [specific trigger/proof] — teams like yours usually lose [number/%] to [status-quo cost] before [event/deadline].
+BODY: [Product] fixes [one cause] by [mechanism], so [role] gets [measurable result] in [timeframe] — no [friction: migration/new headcount].
+CTA: Reply A and I'll send the [2-minute teardown/numbers]; reply B and I'll close the loop. Which one?
+FOLLOW-UP (day 3, new info only): [New proof/benchmark]: [similar team] cut [pain] by [x%] in [time]. Want the same map for [Company] — A yes, B no?
+RULE: one trigger, one number, one ask. Swap every bracket; keep the bones.
+EXAMPLE: "Hiring 12 reps at Acme: ramp in 30 days, no new managers? Saw the 12 open roles — teams usually lose 2 months to slow ramp. Reply A for the 2-minute plan, B to close the loop."
